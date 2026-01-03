@@ -1,0 +1,10 @@
+npm run migration:generate
+
+
+npx typeorm-ts-node-commonjs migration:generate ./src/migrations/CreateBalanceTables -d ./typeorm.datasource.ts
+
+# Run the migration to create tables in database
+npx typeorm-ts-node-commonjs migration:run -d ./typeorm.datasource.ts
+
+driverquery/v
+driver/query/si
